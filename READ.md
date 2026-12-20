@@ -13,3 +13,6 @@ This project demonstrates the integration of a local Git repository with a remot
 - Git Bash
 - HTTPS
 - SSH
+- ## Learning Outcome
+
+Successfully connected a local repository with GitHub using HTTPS.
